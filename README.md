@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/youngchae544/youngchae544/084929f1b3c0c210005e74b8992814d6191c94e2/assets/profile-banner.svg" width="100%" alt="Youngchae Kim · AI Engineering & Backend Development" />
+  <img src="https://raw.githubusercontent.com/youngchae544/youngchae544/4770b250626585e6bea6b53645586d683bf12513/assets/profile-banner.svg" width="100%" alt="Youngchae Kim · AI Engineering" />
 </p>
 
-안녕하세요, 김영채입니다. **신뢰할 수 있는 AI와 안정적인 백엔드**를 고민하며, 추천 시스템·RAG·LLM을 서비스로 구현합니다.
+안녕하세요, 김영채입니다. **신뢰할 수 있는 AI**를 고민하며, 추천 시스템·RAG·LLM을 서비스로 구현합니다.
 
 ## Tech Stack
 
+![Java](https://img.shields.io/badge/Java-FCDC7C?style=flat-square&logo=openjdk&logoColor=33312E)
 ![Python](https://img.shields.io/badge/Python-FCDC7C?style=flat-square&logo=python&logoColor=33312E)
 ![FastAPI](https://img.shields.io/badge/FastAPI-F6EAC3?style=flat-square&logo=fastapi&logoColor=33312E)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-F6EAC3?style=flat-square&logo=googlegemini&logoColor=33312E)
