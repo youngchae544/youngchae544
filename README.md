@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg?v=2" width="100%" alt="Youngchae Kim · AI Engineering & Backend Development" />
+  <img src="https://raw.githubusercontent.com/youngchae544/youngchae544/084929f1b3c0c210005e74b8992814d6191c94e2/assets/profile-banner.svg" width="100%" alt="Youngchae Kim · AI Engineering & Backend Development" />
 </p>
 
 안녕하세요, 김영채입니다. **신뢰할 수 있는 AI와 안정적인 백엔드**를 고민하며, 추천 시스템·RAG·LLM을 서비스로 구현합니다.
