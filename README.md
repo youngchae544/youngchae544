@@ -17,15 +17,15 @@
 
 | Project | Overview |
 | :--- | :--- |
-| **[JJAJO · 짜조 ↗](https://github.com/2026-skhuthon-team1/ai)** | 대학생을 위한 맞춤형 시간표 추천 서비스<br><sub>Python · FastAPI · Gemini API</sub> |
-| **[Booktalk AI ↗](https://github.com/youngchae544/likelion-1st-line-hackathon-5th-AI)** | 검증된 데이터를 근거로 답변하는 AI 서비스<br><sub>Python · FastAPI · RAG · GraphRAG</sub> |
+| **[시간표짜조 ↗](https://github.com/2026-skhuthon-team1/ai)** | 대학생을 위한 맞춤형 시간표 추천 서비스<br><sub>Python · FastAPI · Gemini API</sub> |
+| **[아이랑 북이랑 ↗](https://github.com/youngchae544/likelion-1st-line-hackathon-5th-AI)** | 검증된 데이터를 근거로 답변하는 AI 서비스<br><sub>Python · FastAPI · RAG · GraphRAG</sub> |
 | **[Resume Localizer AI ↗](https://github.com/youngchae544/likelion-14th-Hackathon)** | 해외 취업을 위한 AI 이력서 현지화 서비스<br><sub>Python · FastAPI · Gemini API</sub> |
 
 ## Awards & Experience
 
 - **2026 IT 경진대회 대상**
 - **LIKELION 14th** · AI Track
-- **2026 SKHUTHON** · 짜조(JJAJO) 팀 프로젝트 참여
+- **2026 SKHUTHON** · 시간표짜조 팀 프로젝트 참여
 
 ## Contact
 
