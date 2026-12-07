@@ -6,8 +6,8 @@
 
 ## Tech Stack
 
-![Java](https://img.shields.io/badge/Java-FCDC7C?style=flat-square&logo=openjdk&logoColor=33312E)
 ![Python](https://img.shields.io/badge/Python-FCDC7C?style=flat-square&logo=python&logoColor=33312E)
+![Java](https://img.shields.io/badge/Java-FCDC7C?style=flat-square&logo=openjdk&logoColor=33312E)
 ![FastAPI](https://img.shields.io/badge/FastAPI-F6EAC3?style=flat-square&logo=fastapi&logoColor=33312E)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-F6EAC3?style=flat-square&logo=googlegemini&logoColor=33312E)
 ![Pydantic](https://img.shields.io/badge/Pydantic-F6EAC3?style=flat-square&logo=pydantic&logoColor=33312E)
