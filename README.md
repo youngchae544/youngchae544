@@ -25,7 +25,7 @@
 
 - **2026 IT 경진대회 대상**
 - **LIKELION 14th** · AI Track
-- **2026 SKHUTHON** · 시간표짜조 팀 프로젝트 참여
+- **2026 SKHUTHON 최우수상** · 시간표짜조
 
 ## Contact
 
