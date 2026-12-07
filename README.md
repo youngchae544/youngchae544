@@ -26,3 +26,7 @@
 - **2026 IT 경진대회 대상**
 - **LIKELION 14th** · AI Track
 - **2026 SKHUTHON** · 짜조(JJAJO) 팀 프로젝트 참여
+
+## Contact
+
+[chaeaeng544@gmail.com](mailto:chaeaeng544@gmail.com)
